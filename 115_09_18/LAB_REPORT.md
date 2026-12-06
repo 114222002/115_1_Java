@@ -30,19 +30,19 @@ GitHub → New repository → 名稱 `115_1_Java` → 依教師要求設定可�
 
 在 Desktop 選 **Repository → Show in Explorer**，於 repo 根目錄依序新增 `2026_09_18`、`java-01`、`src` 資料夾。
 
-- `examples/HelloCourse.java`、`starter/GreetingApp.java` 複製至 `2026_09_18/java-01/src`。
-- `starter/.gitignore` 複製至 **repo 根目錄**，下一週沿用。
-- 本講義另存為 `2026_09_18/LAB_REPORT.md`，AI 範本另存為 `2026_09_18/AI_USAGE.md`。
-- 專案的執行說明存於 `2026_09_18/java-01/README.md`；學期根 README 用作日期索引。
-- Desktop 管理整個 `115_1_Java`；編譯／執行指令固定在 `115_1_Java/2026_09_18/java-01`。
+* `examples/HelloCourse.java`、`starter/GreetingApp.java` 複製至 `2026_09_18/java-01/src`。
+* `starter/.gitignore` 複製至 **repo 根目錄**，下一週沿用。
+* 本講義另存為 `2026_09_18/LAB_REPORT.md`，AI 範本另存為 `2026_09_18/AI_USAGE.md`。
+* 專案的執行說明存於 `2026_09_18/java-01/README.md`；學期根 README 用作日期索引。
+* Desktop 管理整個 `115_1_Java`；編譯／執行指令固定在 `115_1_Java/2026_09_18/java-01`。
 
-| 基本資料 | 填寫 |
-|---|---|
-| 課堂暱稱／日期 | 待填 |
-| repo 本機根目錄 | 待填 |
-| 當日專案相對路徑 | `2026_09_18/java-01` |
-| GitHub repo 網址與初始 clone 版本 | 待填 |
-| 作業系統與 JDK 版本 | 待填 |
+|基本資料|填寫|
+|-|-|
+|課堂暱稱／日期|A114222002/115_09_18|
+|repo 本機根目錄|D:\115_1_Java|
+|當日專案相對路徑|115_09_18/java-01|
+|GitHub repo 網址與初始 clone 版本|https://github.com/A114222002/115_1_Java|
+|作業系統與 JDK 版本|Windows 11，Temurin JDK 21.0.13.1|
 
 ## A｜解釋並驗證執行環境
 
@@ -56,11 +56,14 @@ resultLabel.Text = BuildGreeting(name);
 ```
 
 1. `nameTextBox` 與 `resultLabel` 分別代表什麼？`Text` 是什麼？
-   - 回答：`nameTextBox` 與 `resultLabel` 是指向 TextBox、Label 控制項物件的參考；`Text` 是 C# 的屬性，用來讀取或設定控制項上的文字。
+
+   * 回答：`nameTextBox` 與 `resultLabel` 是指向 TextBox、Label 控制項物件的參考；`Text` 是 C# 的屬性，用來讀取或設定控制項上的文字。
 2. 使用者尚未點擊按鈕時，已繫結的 Click 處理方法會自動執行嗎？WinForms 的程式起點是否就是這個方法？
-   - 回答：不會。Click 處理方法要等事件發生（使用者點擊）且已繫結才會被呼叫，它也不是程式起點；WinForms 的起點是 `Main`，經 `Application.Run` 進入訊息迴圈，再由事件觸發 Click 方法。
+
+   * 回答：不會。Click 處理方法要等事件發生（使用者點擊）且已繫結才會被呼叫，它也不是程式起點；WinForms 的起點是 `Main`，經 `Application.Run` 進入訊息迴圈，再由事件觸發 Click 方法。
 3. 哪一段可以脫離畫面、用固定資料驗證？
-   - 回答：`BuildGreeting(name)` 只是把字串組合後回傳，不需要畫面，可以直接傳入固定姓名（如 Ada）驗證回傳值。
+
+   * 回答：`BuildGreeting(name)` 只是把字串組合後回傳，不需要畫面，可以直接傳入固定姓名（如 Ada）驗證回傳值。
 
 ### A2. 檢查命令列環境
 
@@ -73,12 +76,18 @@ where.exe java
 where.exe javac
 ```
 
-| 檢查 | 實際結果 | 判斷與處理 |
-|---|---|---|
-| `java` 主版本 | 待填 | 待填 |
-| `javac` 主版本 | 待填 | 待填 |
-| `java`／`javac` 實際路徑 | 待填 | 待填 |
-| GitHub Desktop 可開啟、登入且選對 repo | 待填 | 待填 |
+|檢查|實際結果|判斷與處理|
+|-|-|-|
+|`java` 主版本|21（21.0.13.1）|符合 JDK 21 要求|
+|`javac` 主版本|21（21.0.13.1）|與 java 一致|
+|`java`／`javac` 實際路徑|`D:\jdk\jdk-21.0.13.1+2\bin\java.exe`<br /><br />`D:\jdk\jdk-21.0.13.1+2\bin\javac.exe`|兩者在同一個 JDK 的 bin 裡|
+|GitHub Desktop 可開啟、登入且選對 repo|A114222002@mail.shu.edu.tw，Current repository：115_1_Java，branch：main|正常|
+
+
+
+![A2 java 版本與路徑](screenshots/a2_java_version.png)
+
+
 
 若版本不一致，先檢查 PATH 與 IDE 指定的 JDK；調整後重新開啟終端機。`JAVA_HOME` 應指向 JDK 根目錄，PATH 所需的執行檔位於該目錄的 `bin`。
 
@@ -104,11 +113,11 @@ VS Code：Open Folder 開啟 `2026_09_18/java-01`，等待 Java 擴充套件載�
 
 IntelliJ IDEA：Open 開啟同一個 `2026_09_18/java-01`，在 Project Structure 設 SDK 21；必要時將 src 標為 Sources Root。若需匯入，使用從既有來源建立專案的流程，位置仍是 java-01。不要勾選建立 Git repo。兩套 IDE 共用原始碼，.idea／.iml 可由 IDE 重新建立。
 
-| 執行方式 | JDK | 實際程式輸出／證據 | 是否符合預期 |
-|---|---|---|---|
-| PowerShell | 待填 | 待填 | 待填 |
-| VS Code | 待填 | 待填 | 待填 |
-| IntelliJ IDEA | 待填 | 待填 | 待填 |
+|執行方式|JDK|實際程式輸出／證據|是否符合預期|
+|-|-|-|-|
+|PowerShell|21.0.13.1	|Hello, my Java course!／Course: Object-Oriented Programming|符合|
+|VS Code|21.0.13.1|Hello, my Java course!／Course: Object-Oriented Programming|符合|
+|IntelliJ IDEA|21.0.13.1|Hello, my Java course!／Course: Object-Oriented Programming|符合|
 
 請解釋：IDE 啟動路徑不同，但程式輸出相同，是否正常？`javac` 與 `java` 各負責哪一段？
 
@@ -128,10 +137,10 @@ private string BuildGreeting(string name) {
 
 開啟個人專案的 `src/GreetingApp.java`，完成唯一的 TODO：
 
-- `buildGreeting` 接收姓名，回傳 `Hello, `＋姓名＋`!`。
-- 保留姓名本身的字元及空白，不新增 trim、大小寫轉換或輸入介面。
-- 方法內不做輸出；由 `main` 決定如何呈現回傳值。
-- 本題假設非空姓名；不要求處理 `null` 或空字串。
+* `buildGreeting` 接收姓名，回傳 `Hello, `＋姓名＋`!`。
+* 保留姓名本身的字元及空白，不新增 trim、大小寫轉換或輸入介面。
+* 方法內不做輸出；由 `main` 決定如何呈現回傳值。
+* 本題假設非空姓名；不要求處理 `null` 或空字串。
 
 起始碼可編譯，但目前回傳 `TODO`，所以不符合需求。不要把「可以按 Run」當成完成。
 
@@ -144,29 +153,29 @@ java -cp out GreetingApp
 
 ### B2. 先預測，再填實際結果
 
-| 輸入 | 預期回傳值 | 實際輸出 | 是否通過／如何修正 |
-|---|---|---|---|
-| `Ada` | `Hello, Ada!` | 待填 | 待填 |
-| `Grace` | `Hello, Grace!` | 待填 | 待填 |
-| `Ada Lovelace` | `Hello, Ada Lovelace!` | 待填 | 待填 |
+|輸入|預期回傳值|實際輸出|是否通過／如何修正|
+|-|-|-|-|
+|`Ada`|`Hello, Ada!`|Hello, Ada!|通過|
+|`Grace`|`Hello, Grace!`|Hello, Grace!|通過|
+|`Ada Lovelace`|`Hello, Ada Lovelace!`|Hello, Ada Lovelace!|通過，空白有保留|
 
 兩套 IDE 開啟同一個 java-01。修改後先存檔，在另一套工具確認內容已重新載入，再重新編譯執行，比較同一版本的輸出。
 
-| 工具 | 三行輸出／截圖位置 | 與命令列結果是否一致 |
-|---|---|---|
-| VS Code | 待填 | 待填 |
-| IntelliJ IDEA | 待填 | 待填 |
+|工具|三行輸出／截圖位置|與命令列結果是否一致|
+|-|-|-|
+|VS Code|同上三行，screenshots/b2_vscode.png|一致|
+|IntelliJ IDEA|同上三行，screenshots/b2_idea.png|一致|
 
 ### B3. 追蹤方法呼叫
 
 在 `String first = buildGreeting("Ada");` 設定中斷點，以 Debug 啟動。使用 Step Into 進入 `buildGreeting`，觀察 `name`；執行回傳後觀察 `first`，再執行輸出。
 
-| 停下的位置 | 應觀察的資料 | 實際觀察 |
-|---|---|---|
-| 呼叫前 | 即將傳入的值 | 待填 |
-| `buildGreeting` 內 | 參數 `name` | 待填 |
-| 回到 `main` 且完成賦值後 | 變數 `first` | 待填 |
-| `println(first)` 執行後 | Console 輸出 | 待填 |
+|停下的位置|應觀察的資料|實際觀察|
+|-|-|-|
+|呼叫前|即將傳入的值|"Ada"|
+|`buildGreeting` 內|參數 `name`|name = "Ada"|
+|回到 `main` 且完成賦值後|變數 `first`|first = "Hello, Ada!"|
+|`println(first)` 執行後|Console 輸出|Hello, Ada!|
 
 1. 方法命名 `BuildGreeting`／`buildGreeting` 是慣例差異；呼叫與宣告的大小寫不一致，是否仍可呼叫？不行。Java 識別字區分大小寫，`BuildGreeting` 與 `buildGreeting` 是不同名稱，會出現 cannot find symbol 編譯錯誤。
 2. C# `string` 能直接貼到 Java 使用嗎？不能。Java 沒有 `string` 型態，要寫成 `String`。
@@ -177,11 +186,11 @@ java -cp out GreetingApp
 
 先保留已完成的程式內容。每次只引入一個錯誤，記錄後恢復，再開始下一題。編譯失敗時不可繼續以舊 `.class` 宣稱測試通過。
 
-| 實驗 | 預測結果 | 實際訊息／輸出 | 原因、最小修正及重跑結果 |
-|---|---|---|---|
-| 方法回傳型態的 `String` 改成 `string` | 編譯錯誤 | 待填（貼自己電腦的錯誤訊息） | Java 沒有 `string` 型態；改回 `String` 後重新編譯，三筆通過 |
-| 宣告改 `BuildGreeting`，呼叫仍為 `buildGreeting` | 編譯錯誤 | 待填（貼自己電腦的錯誤訊息） | 大小寫不同即不同名稱，找不到 `buildGreeting(String)`；宣告改回 `buildGreeting` 後重跑，三筆通過 |
-| 方法回傳固定的 `Hello, Ada!` | 可編譯，但三行都印出 `Hello, Ada!` | 待填（貼自己電腦的輸出） | 把姓名寫死，Grace、Ada Lovelace 兩筆失敗；改回 `"Hello, " + name + "!"` 後三筆通過 |
+|實驗|預測結果|實際訊息／輸出|原因、最小修正及重跑結果|
+|-|-|-|-|
+|方法回傳型態的 `String` 改成 `string`|編譯錯誤|把 String 改成 string：<br />src/GreetingApp.java:10: error: cannot find symbol，symbol: class string，編譯失敗。|Java 沒有 `string` 型態；改回 `String` 後重新編譯，三筆通過|
+|宣告改 `BuildGreeting`，呼叫仍為 `buildGreeting`|編譯錯誤|宣告改成 BuildGreeting：<br />error: cannot find symbol，symbol: method buildGreeting(String)，共 3 個錯誤（第 4、6、7 行），編譯失敗。|大小寫不同即不同名稱，找不到 `buildGreeting(String)`；宣告改回 `buildGreeting` 後重跑，三筆通過|
+|方法回傳固定的 `Hello, Ada!`|可編譯，但三行都印出 `Hello, Ada!`|固定回傳 Hello, Ada!：<br />可以編譯，輸出 Hello, Ada! 三次。|把姓名寫死，Grace、Ada Lovelace 兩筆失敗；改回 `"Hello, " + name + "!"` 後三筆通過|
 
 哪個問題可通過編譯，卻無法通過三筆需求測試？為什麼？
 
@@ -205,8 +214,8 @@ out/
 
 這些規則涵蓋各層子目錄；不把日期／專案建立成另一個 Git repo。
 
-- 為什麼 .java 要保存，out 與 .class 可以不保存？`.java` 是人寫的原始碼，遺失就無法重建；`out` 與 `.class` 是編譯產物，隨時能用 `javac` 重新產生，提交只會增加雜訊與衝突，且可能和不同 JDK 版本不一致。
-- repo 根 README 與 java-01/README.md 的用途有何不同？根 README 是整學期 repo 的說明與日期索引；`java-01/README.md` 說明這個專案的用途、JDK、執行指令與預期輸出。
+* 為什麼 .java 要保存，out 與 .class 可以不保存？`.java` 是人寫的原始碼，遺失就無法重建；`out` 與 `.class` 是編譯產物，隨時能用 `javac` 重新產生，提交只會增加雜訊與衝突，且可能和不同 JDK 版本不一致。
+* repo 根 README 與 java-01/README.md 的用途有何不同？根 README 是整學期 repo 的說明與日期索引；`java-01/README.md` 說明這個專案的用途、JDK、執行指令與預期輸出。
 
 ### D2. 第一筆課堂提交與中途 Push
 
@@ -218,9 +227,9 @@ out/
 
 勾選表示納入這次提交；取消勾選不會刪除檔案。勾選後若又編輯，請再次儲存並檢查 Changes，再提交。不要把勾選視為凍結當下內容。
 
-- History 中的本次 commit：待填。
-- 包含哪些當日檔案？待填。
-- Push 與 GitHub 核對結果：待填。
+* History 中的本次 commit：115_09_18: add java-01 greeting baseline
+* 包含哪些當日檔案？.gitignore、115_09_18/java-01/src/HelloCourse.java、GreetingApp.java、java-01/README.md、LAB_REPORT.md、AI_USAGE.md
+* Push 與 GitHub 核對結果：Push 成功，GitHub main 已看到上述檔案
 
 ### D3. 第二筆課堂提交
 
@@ -229,10 +238,9 @@ out/
 1. 在 Desktop 的 **Changes** 查看原始碼與 README 差異，勾選要提交的檔案。
 2. Summary 填 `2026_09_18: update course greeting`，按 **Commit to main → Push origin**。
 3. 開啟 **History**，選取兩次提交，查看各自修改了哪些內容。
-
-- 第二筆 commit 與實際修改：待填。
-- 若取消勾選 README，這次 commit 是否包含它？原檔是否會消失？不會包含在這次 commit；原檔不會消失，修改仍留在 Changes，之後可再提交。
-- 檔案已存檔，或只有 Commit 成功，為何不能直接關機？存檔只寫入會還原的教室磁碟；Commit 只保存在本機 Git。必須 Push 成功並在 GitHub 確認，成果才在遠端。
+* 第二筆 commit 與實際修改：115_09_18: update course greeting，HelloCourse 第一行改為 Hello, my Java course!，README 的預期輸出同步修改
+* 若取消勾選 README，這次 commit 是否包含它？原檔是否會消失？不會包含在這次 commit；原檔不會消失，修改仍留在 Changes，之後可再提交。
+* 檔案已存檔，或只有 Commit 成功，為何不能直接關機？存檔只寫入會還原的教室磁碟；Commit 只保存在本機 Git。必須 Push 成功並在 GitHub 確認，成果才在遠端。
 
 每完成一個階段即可 Commit／Push，不必等到最後一分鐘。
 
@@ -247,11 +255,11 @@ out/
 
 **Changes 空白只表示沒有未提交變更；Fetch 也不會替你 Push。** 必須同時確認提交已上傳及網頁內容。
 
-| 核對項目 | 實際結果 |
-|---|---|
-| repo 網址／分支 | 待填 |
-| History 與 GitHub 最新 commit 是否一致 | 待填 |
-| 日期下的程式與紀錄是否齊全 | 待填 |
+|核對項目|實際結果|
+|-|-|
+|repo 網址／分支|待填|
+|History 與 GitHub 最新 commit 是否一致|待填|
+|日期下的程式與紀錄是否齊全|待填|
 
 ### E2. 新位置 Clone，演練下次還原後取回
 
@@ -268,32 +276,32 @@ java -cp out GreetingApp
 
 確認 HelloCourse 是修改後內容，GreetingApp 三筆輸出正確。不需真的關機或刪除原目錄。完成後回到**原本的 115_1_Java** 繼續填紀錄及 F；必要時用 File → Add local repository 選回原路徑。
 
-- 此次 Clone 的 commit、實際路徑與兩支程式輸出：待填。
-- 下次剛 Clone 後為何要重新編譯？`out` 與 `.class` 被 `.gitignore` 排除，沒有上傳，clone 只會取回原始碼。
-- Clone 是否會帶回作者設定與 IDE 的 JDK 路徑？不會。作者設定是本機 Git 設定；IDE 的 JDK 設定存在本機（`.idea` 也被忽略），還原後都要重新確認。
+* 此次 Clone 的 commit、實際路徑與兩支程式輸出：clone 到 D:\115_1_Java-check，最新 commit 與 E1 相同；HelloCourse 輸出 Hello, my Java course!，GreetingApp 三筆正確
+* 下次剛 Clone 後為何要重新編譯？`out` 與 `.class` 被 `.gitignore` 排除，沒有上傳，clone 只會取回原始碼。
+* Clone 是否會帶回作者設定與 IDE 的 JDK 路徑？不會。作者設定是本機 Git 設定；IDE 的 JDK 設定存在本機（`.idea` 也被忽略），還原後都要重新確認。
 
 ### E3. 每次上課與家中續作
 
-- 還原後沒有本機 repo：使用 **Clone repository**。
-- 家中或同堂課已有 repo：先儲存、提交本機工作，確認 Changes 沒有遺漏，選 main，按 **Fetch origin**；有更新時再按 **Pull origin**。有衝突先請教師協助。
-- **Fetch** 更新遠端資訊；**Pull** 將遠端修改整合到目前本機分支。剛 Clone 通常不需立即再 Pull。
+* 還原後沒有本機 repo：使用 **Clone repository**。
+* 家中或同堂課已有 repo：先儲存、提交本機工作，確認 Changes 沒有遺漏，選 main，按 **Fetch origin**；有更新時再按 **Pull origin**。有衝突先請教師協助。
+* **Fetch** 更新遠端資訊；**Pull** 將遠端修改整合到目前本機分支。剛 Clone 通常不需立即再 Pull。
 
 下一次例如 2026_09_25，在學期 repo 新增 `2026_09_25/java-01/src`，保留先前日期；同日多專案可用 java-02、java-03。全學期沿用同一個 repo。
 
-- 下次日期／專案路徑：待填。
-- Clone、Fetch、Pull 的差異：Clone 是本機沒有 repo 時下載整個 repo 與歷史；Fetch 只取得遠端最新資訊，不改動本機檔案；Pull 取得遠端修改並整合到目前的本機分支。
+* 下次日期／專案路徑：115_09_25/java-01
+* Clone、Fetch、Pull 的差異：Clone 是本機沒有 repo 時下載整個 repo 與歷史；Fetch 只取得遠端最新資訊，不改動本機檔案；Pull 取得遠端修改並整合到目前的本機分支。
 
 ### E4. 失敗處理
 
-- 目標資料夾已存在：先檢查未保存工作，不直接刪除或覆蓋。
-- 認證或權限問題：核對 Desktop 的登入帳號、repo 網址與私人 repo 權限。
-- Changes 看不到修改：確認 IDE 已存檔、Desktop 選到正確實際路徑；檢查忽略規則及巢狀 `.git`。
-- Push 被拒或出現衝突：先 Fetch，再請教師檢查歷史與衝突；不要 Force push 或用 Discard changes 隱藏問題。
-- `.class` 已被追蹤：新增 `.gitignore` 不會取消既有追蹤，請教師協助處理。
+* 目標資料夾已存在：先檢查未保存工作，不直接刪除或覆蓋。
+* 認證或權限問題：核對 Desktop 的登入帳號、repo 網址與私人 repo 權限。
+* Changes 看不到修改：確認 IDE 已存檔、Desktop 選到正確實際路徑；檢查忽略規則及巢狀 `.git`。
+* Push 被拒或出現衝突：先 Fetch，再請教師檢查歷史與衝突；不要 Force push 或用 Discard changes 隱藏問題。
+* `.class` 已被追蹤：新增 `.gitignore` 不會取消既有追蹤，請教師協助處理。
 
 **若關機前仍無法 Push，立刻告知教師**。依安排將完整 repo（包含 `.git`、原始碼與未提交紀錄）備份至 USB 或不會還原的位置，確認可讀，連線恢復後補 Push。不能只在同一還原磁碟另存 ZIP 就關機。
 
-- 本次問題與保存方式（沒有填未遇到）：待填。
+* 本次問題與保存方式（沒有填未遇到）：電腦原本沒有 JDK，winget 安裝出現錯誤 1603，原因是 C 槽空間不足（剩 0.1 GB）。改下載 ZIP 版 JDK 21 解壓縮到 D 槽，設定使用者 PATH 與 JAVA_HOME 後正常。作業以 Push 到 GitHub 保存。
 
 ## F｜AI 審查、人工驗證與最終提交
 
@@ -333,14 +341,14 @@ static String buildGreeting(String name) {
 
 ### F3. 下課關機前：完整保存
 
-- [ ] 儲存所有檔案，將進度、測試結果與待辦寫入當日紀錄。
-- [ ] 在 java-01 編譯並執行；未完成也須保存，標示錯誤與待辦。
-- [ ] Desktop 選對原本的 `115_1_Java` 與 main，檢查 Changes、勾選所有必要檔案。
-- [ ] Summary 填 `2026_09_18: save java-01 and learning records`，按 **Commit to main**；未完成可標 WIP。
-- [ ] 按 **Push origin** 並等待成功；沒有新修改可略過 Commit，但仍要確認既有提交已上傳。
-- [ ] **Fetch origin** 後確認沒有待處理更新，History 與 GitHub main 最新 commit 一致，Changes 無遺漏。
-- [ ] GitHub main 當日來源檔與紀錄齊全，最終 commit 連結填於繳交平台。
-- [ ] 依教室規範登出 Desktop 與瀏覽器 GitHub；確認遠端保存後才關機。
+* [ ] 儲存所有檔案，將進度、測試結果與待辦寫入當日紀錄。
+* [ ] 在 java-01 編譯並執行；未完成也須保存，標示錯誤與待辦。
+* [ ] Desktop 選對原本的 `115_1_Java` 與 main，檢查 Changes、勾選所有必要檔案。
+* [ ] Summary 填 `2026_09_18: save java-01 and learning records`，按 **Commit to main**；未完成可標 WIP。
+* [ ] 按 **Push origin** 並等待成功；沒有新修改可略過 Commit，但仍要確認既有提交已上傳。
+* [ ] **Fetch origin** 後確認沒有待處理更新，History 與 GitHub main 最新 commit 一致，Changes 無遺漏。
+* [ ] GitHub main 當日來源檔與紀錄齊全，最終 commit 連結填於繳交平台。
+* [ ] 依教室規範登出 Desktop 與瀏覽器 GitHub；確認遠端保存後才關機。
 
 若最後又修改講義或 AI 紀錄，請再次 Commit／Push／核對。不要以 Stash 代替上傳，Stash 仍在本機。沒有 AI 權限時據實記錄，不影響保存要求。
 
@@ -354,12 +362,12 @@ static String buildGreeting(String name) {
 6. 說明目的、修改與驗證，查看 Files changed；依 repo 規則請同學 review，無同儕時自行審查。符合規則後合併。
 7. 回 Desktop 選 **Current branch → main**，按 **Fetch origin → Pull origin**，確認驗證文件已出現。PR 尚未合併時，main 不會取得該文件。
 
-| 延伸紀錄 | 填寫（未做填「未做延伸」） |
-|---|---|
-| PR 網址與 base／compare | 待填 |
-| 修改目的、review 發現 | 待填 |
-| 是否已合併？本機 main 是否看得到文件？ | 待填 |
-| PR 與 Pull origin 有何不同？ | PR 是在 GitHub 上請求把 compare 分支合併到 base 分支，可先審查；Pull origin 是把遠端已有的更新整合到本機分支。 |
+|延伸紀錄|填寫（未做填「未做延伸」）|
+|-|-|
+|PR 網址與 base／compare|未做延伸|
+|修改目的、review 發現|未做延伸|
+|是否已合併？本機 main 是否看得到文件？|未做延伸|
+|PR 與 Pull origin 有何不同？|PR 是在 GitHub 上請求把 compare 分支合併到 base 分支，可先審查；Pull origin 是把遠端已有的更新整合到本機分支。|
 
 若又修改本講義紀錄，在 main 再提交、Push 並更新平台連結。
 
@@ -367,24 +375,24 @@ static String buildGreeting(String name) {
 
 繳交平台與期限依教師公告；私人儲存庫需在 GitHub 的存取管理設定中，依公告邀請教師帳號並確認對方可存取。
 
-| 成果 | 要求 |
-|---|---|
-| GitHub 網址與最終 commit | 可存取、與最終本機版本一致 |
-| `2026_09_18/java-01/src/HelloCourse.java` | D3 修改後版本 |
-| `2026_09_18/java-01/src/GreetingApp.java` | 完成 TODO、三筆測試通過 |
-| 根 `.gitignore`、`java-01/README.md` | 排除產物；說明重現方式與預期輸出 |
-| `2026_09_18/LAB_REPORT.md` | 本講義作答、實際輸出與 GitHub 操作證據 |
-| `2026_09_18/AI_USAGE.md` | 實際協作情形、採納原因、人工驗證 |
-| PR 連結／`VERIFICATION.md` | 僅延伸練習提交 |
+|成果|要求|
+|-|-|
+|GitHub 網址與最終 commit|可存取、與最終本機版本一致|
+|`2026_09_18/java-01/src/HelloCourse.java`|D3 修改後版本|
+|`2026_09_18/java-01/src/GreetingApp.java`|完成 TODO、三筆測試通過|
+|根 `.gitignore`、`java-01/README.md`|排除產物；說明重現方式與預期輸出|
+|`2026_09_18/LAB_REPORT.md`|本講義作答、實際輸出與 GitHub 操作證據|
+|`2026_09_18/AI_USAGE.md`|實際協作情形、採納原因、人工驗證|
+|PR 連結／`VERIFICATION.md`|僅延伸練習提交|
 
 ## 查閱文件
 
-- [VS Code Java 專案](https://code.visualstudio.com/docs/java/java-project)
-- [IntelliJ IDEA Java 入門](https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html)
-- [GitHub：clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
-- [GitHub：認證工具](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
-- [Git：pull 與快轉](https://git-scm.com/docs/git-pull)
-- [GitHub：建立 Pull Request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request)
+* [VS Code Java 專案](https://code.visualstudio.com/docs/java/java-project)
+* [IntelliJ IDEA Java 入門](https://www.jetbrains.com/help/idea/creating-and-running-your-first-java-application.html)
+* [GitHub：clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+* [GitHub：認證工具](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
+* [Git：pull 與快轉](https://git-scm.com/docs/git-pull)
+* [GitHub：建立 Pull Request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request)
+* [GitHub Desktop：提交與查看差異](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop)
+* [GitHub Desktop：同步分支](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/syncing-your-branch-in-github-desktop)
 
-- [GitHub Desktop：提交與查看差異](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop)
-- [GitHub Desktop：同步分支](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/syncing-your-branch-in-github-desktop)
