@@ -238,7 +238,7 @@ out/
 1. 在 Desktop 的 **Changes** 查看原始碼與 README 差異，勾選要提交的檔案。
 2. Summary 填 `2026_09_18: update course greeting`，按 **Commit to main → Push origin**。
 3. 開啟 **History**，選取兩次提交，查看各自修改了哪些內容。
-* 第二筆 commit 與實際修改：115_09_18: update course greeting，HelloCourse 第一行改為 Hello, my Java course!，README 的預期輸出同步修改
+* 第二筆 commit 與實際修改：HelloCourse 修改已包含在先前的提交中，未另外分成第二筆提交
 * 若取消勾選 README，這次 commit 是否包含它？原檔是否會消失？不會包含在這次 commit；原檔不會消失，修改仍留在 Changes，之後可再提交。
 * 檔案已存檔，或只有 Commit 成功，為何不能直接關機？存檔只寫入會還原的教室磁碟；Commit 只保存在本機 Git。必須 Push 成功並在 GitHub 確認，成果才在遠端。
 
@@ -333,7 +333,7 @@ static String buildGreeting(String name) {
 }
 ```
 
-1. 把這段放入測試副本，主程式執行 `System.out.println(buildGreeting("Ada"));`，精確記錄包含空白行的輸出：預測為第一行 `Hello, Ada!`，第二行是空白行（實際執行後確認：待填）。
+1. 把這段放入測試副本，主程式執行 `System.out.println(buildGreeting("Ada"));`，精確記錄包含空白行的輸出：預測為第一行 `Hello, Ada!`，第二行是空白行（實際執行後確認：Hello, Ada! 後接一行空白行）。
 2. 實際回傳值是什麼？若 UI 顯示這個回傳值會得到什麼？回傳值是空字串 `""`；UI 顯示回傳值時會是一片空白。
 3. 為何此建議不符合 B 的需求？最小修正方向為何？需求要求方法不輸出、回傳組好的字串；這段在方法內輸出且回傳空字串。最小修正：刪除 `println`，改為 `return "Hello, " + name + "!";`。
 
