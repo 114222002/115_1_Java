@@ -20,6 +20,7 @@
 | `calculateBatteryPercent(6)` 回傳什麼？誰負責輸出？ | 回傳 30.0；方法只回傳，由 `showDashboard` 組字串並 println 輸出 | 6／0 固定狀態儀表板顯示 `battery=30.0` |
 
 本機 repo 路徑：`D:\115_1_Java`。當日專案：`115_10_16/java-03`。初版 commit：（開工前 History 最上面那筆的 7 碼）。
+17cc76d
 
 ## B｜單次指令：先判斷，再更新（40 分鐘）
 
@@ -152,12 +153,14 @@ AI 除錯三選一，先保存人工初版。以下是**教師設計的模擬 AI
 
 ## F｜保存、推送、取回驗證（15 分鐘）
 
-- [ ] 存檔並重新編譯；LAB_REPORT、AI_USAGE、src、README 齊全，不交 out 或 .class。
-- [ ] Desktop 檢查差異，commit 描述修改目的，Push origin；到 GitHub 核對當日來源與紀錄。
-- [ ] 有家中副本，續作前 Fetch／Pull；CLI 選讀使用 `git pull --ff-only`，失敗先請教師診斷，不強制覆蓋。
-- [ ] 以不同本機路徑建立全新 clone，在 java-03 重編譯並跑 1、1、2；不可刪原副本。未完成者標示待驗證。
+- [x] 存檔並重新編譯；LAB_REPORT、AI_USAGE、src、README 齊全，不交 out 或 .class。
+- [x] Desktop 檢查差異，commit 描述修改目的，Push origin；到 GitHub 核對當日來源與紀錄。
+- [] 有家中副本，續作前 Fetch／Pull；CLI 選讀使用 `git pull --ff-only`，失敗先請教師診斷，不強制覆蓋。
+- [x] 以不同本機路徑建立全新 clone，在 java-03 重編譯並跑 1、1、2；不可刪原副本。未完成者標示待驗證。
 
-最新 commit／遠端核對：（Push 後填：最新 commit 7 碼，GitHub 上 115_10_16 的程式與紀錄是否齊全）。全新 clone 路徑、版本、指令、結果：（clone 到 `D:\115_1_Java-check` 後填：路徑、JDK 21.0.13.1、輸入 1、1、2、結果）。未完成事項：無（G 選做未做）。推送失敗時保留完整 repo 到不受還原影響的位置、確認可讀並請教師協助，不直接關機。
+最新 commit／遠端核對：a3438ab，GitHub 上 115_10_16 的 java-03/src、README、LAB_REPORT、AI_USAGE、截圖皆齊全。全新 clone 路徑、版本、指令、結果：`D:\115_1_Java-check`，JDK 21.0.13.1，執行 `javac --release 21 -encoding UTF-8 -d out src/*.java` 與 `java -cp out RoverMission`，輸入 1、1、2，結果 energy=6、samples=5、actionCount=3，SUCCESS。未完成事項：無（G 選做未做）。推送失敗時保留完整 repo 到不受還原影響的位置、確認可讀並請教師協助，不直接關機。
+
+![F 節 clone 驗證](screenshots/week03_clone_check.png)
 
 ## G｜課後選做
 
