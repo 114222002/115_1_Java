@@ -300,5 +300,5 @@ script={2, 1}
 ## H｜保存與繳交
 
 - 正式 src 為正確版：欄位不加 static、用 equals；script 已恢復 {1,1,2}；E1 暫時輸出已移除。共 8 個 Java 檔。
-- GitHub repo／作業目錄：https://github.com/114222002/115_1_Java ／ `115_11_06/java-05`；最終 commit：（Push 後填 7 碼）。
+- GitHub repo／作業目錄：https://github.com/114222002/115_1_Java ／ `115_11_06/java-05`；最終 commit：（8242429）。
 - 新副本驗證：（在 `D:\115_1_Java-check` Pull 後填：JDK 21.0.13.1、編譯成功、回放能源 14、8、6，6/5/3 任務成功，電量百分比=30.0）。
