@@ -269,9 +269,8 @@ script={2, 1}
 - commit、push，核對 GitHub main 最新 commit 與來源檔。只 commit 或 Changes 空白不代表已推送。
 - 在另一位置 clone，同一專案重新編譯並跑 MissionLog；課堂不足可課後完成。
 
-GitHub repo/作業目錄：https://github.com/114222002/115_1_Java ／ `115_10_30/java-04`；最終 commit：（Push 後填 7 碼）。
-本人新副本 JDK/編譯/預設輸出：（在 `D:\115_1_Java-check` Pull 後填：JDK 21.0.13.1、編譯成功、{1,1,2} 輸出 6/5/3 任務成功）。
-推送若失敗先請教師協助，仍無法推送時保存完整 repo 至不會還原的位置，確認可讀並後續補推。
+GitHub repo/作業目錄：https://github.com/114222002/115_1_Java ／ 115_10_30/java-04；最終 commit：（第 4 步那筆的 7 碼）。
+本人新副本 JDK/編譯/預設輸出：D:\115_1_Java-check，JDK 21.0.13.1，編譯成功，{1,1,2} 輸出 6/5/3 任務成功，電量百分比=30.0。
 
 ## 課後選做
 
