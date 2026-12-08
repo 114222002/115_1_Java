@@ -6,7 +6,7 @@
 
 ## A｜取回與動機
 
-- 本機 repo：`D:\115_1_Java`；當日專案：`115_11_06/java-05`；開工前取回的 commit：（填 History 最上面那筆 7 碼）。
+- 本機 repo：`D:\115_1_Java`；當日專案：`115_11_06/java-05`；開工前取回的 commit：（701f34e）。
 - `java -version`：openjdk version "21.0.13.1"（Temurin-21.0.13.1+2）；`javac -version`：javac 21.0.13.1。
 - 上週三條平行清單的風險：若第 2 步漏了 `energyLog.add(energy)`，energyLog 變成 [14, 6]，索引 1 會把第 3 步的 6 配給第 2 步，索引 2 讀 energyLog 會越界。三條清單只靠「同一個索引」配對，沒有任何東西保證它們屬於同一步；本週改成一步一個 MissionStep 物件。
 
@@ -108,7 +108,7 @@ Java 一律傳值；物件參數拿到的是參考值的副本。透過副本呼
 
 ### D2 IntelliJ IDEA 三檔合作
 
-以 IDEA 開啟 `java-05`，確認 Project SDK 與 `src` 為 Sources Root，從 SnapshotDemo 的 main 執行（不是 StepCard 或 RoverBattery）。IDEA 實際操作：待補。
+以 IDEA 開啟 `java-05`，確認 Project SDK 與 `src` 為 Sources Root，從 SnapshotDemo 的 main 執行（不是 StepCard 或 RoverBattery）。IDEA 實際操作：已用 IntelliJ IDEA 開啟 java-05，從 SnapshotDemo 的 main 執行，輸出與終端機相同。
 
 ### D3 SnapshotDemo
 
@@ -156,6 +156,8 @@ Java 一律傳值；物件參數拿到的是參考值的副本。透過副本呼
 | {2,1} | 12/3/2 任務未完成 | 12/3/2 任務未完成 | 2/2/0/0 | [0,1,1,0] | 12 | 是 |
 
 完整輸出：
+
+![第五週驗證](screenshots/week05_verify_1.png)
 
 ```text
 script={1, 1, 2}
