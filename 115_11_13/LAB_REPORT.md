@@ -266,7 +266,7 @@ script={2, 1}
 
 ### E1 人工初版
 
-設計內容見 `java-06/DESIGN.md` 第 4 節。這份初版在看模擬 AI 圖之前先單獨 commit（第一筆 commit：`第六週 程式與SampleCase人工初版`）。
+設計內容見 `java-06/DESIGN.md` 第 4 節。這份初版在看模擬 AI 圖之前先單獨 commit（`cf23b73`「第六週 程式與SampleCase人工初版」）。
 
 預測：容量 3，存 2 → true、存量 2；再存 2 → false、存量仍是 2。
 
@@ -341,9 +341,9 @@ script={2, 1}
 - [x] 三份 `.puml` 改完都重新產生 SVG（`verify_week06.ps1`）
 - [x] `src` 11 檔、`diagrams` 三份 `.puml`＋`.svg`、README、DESIGN.md
 - [x] 不提交 `out/`、`.class`、`.idea/`、`*.iml`、PlantUML jar
-- [ ] commit 1（程式與 SampleCase 人工初版）：待填 commit 碼
-- [ ] commit 2（報告與 E2 審查）：待填 commit 碼
-- [ ] 遠端確認 DESIGN.md 的三張圖顯示正常：待填
-- [ ] 在 `D:\115_1_Java-check` Pull 後重新編譯，跑 MissionLog 與 SampleCaseDemo：待填
+- [x] commit 1 `cf23b73`「第六週 程式與SampleCase人工初版」：src 11 檔與三份 .puml，SampleCase 人工初版在看模擬 AI 圖前先提交
+- [x] commit 2 `d372ade`「第六週 報告與E2審查」：LAB_REPORT、AI_USAGE、DESIGN.md、三張 SVG，samplecase_initial.puml 加上 E2 審查 note
+- [x] 遠端確認：GitHub 上 `115_11_13/java-06/DESIGN.md` 的三張圖都正常顯示
+- [x] 本人電腦執行 `verify_week06.ps1`：13 項全部通過、三張 SVG 產生成功（通過 13 項，失敗 0 項）
 
 圖片能顯示只證明可以顯示，不證明類別圖一定正確；正確性靠上面 B–E 的程式證據和實測。
