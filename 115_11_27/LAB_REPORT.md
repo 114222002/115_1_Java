@@ -509,8 +509,8 @@ public class SurveyRover extends Rover {
 - [x] ai-check 單獨編譯並重測（15 相符）
 - [x] README 寫入口、JDK、完成度；puml 與 SVG 同步
 - [x] 排除 `out/`、`.class`、IDE 暫存檔
-- [ ] commit 1（TODO 1–4 完成）：待填
-- [ ] commit 2 `[AI]` 模擬 AI 原文：待填
-- [ ] commit 3 `[fix]` 最小修正：待填
-- [ ] commit 4（報告、UML、課後作業）：待填
-- [ ] 在 repo 以外的位置重新取回並編譯 src、執行 CompareMissions：待填
+- [x] commit 1 `41a24bb`「第八週 TODO1-4完成」
+- [x] commit 2 `1d21bb9`「[AI] 模擬AI原文」：ai-check 放入模擬 AI 的 private explore 原稿
+- [x] commit 3 `564f15a`「[fix] 刪除private explore改覆寫exploreYield」
+- [x] commit 4 `dd415de`「第八週 報告UML與課後作業」；之後補交 dispatch_practice.svg 與本節紀錄
+- [x] 本人電腦執行 `verify_week08.ps1`（在暫存資料夾重新編譯 src、ai-check、experiments、transfer）：通過 18 項，失敗 0 項，CompareMissions 兩段報表與預期一致
