@@ -147,8 +147,7 @@ script={2, 2, 2, 2, 2}
 最終能源=10, 樣本數=5, 行動次數=5 -> 任務成功
 電量百分比=50.0
 
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={3, 9, 0}
 === 任務回放 ===
 步驟 1: 指令=3, 結果=能源已滿, 能源=20
@@ -160,8 +159,7 @@ script={3, 9, 0}
 最終能源=20, 樣本數=0, 行動次數=0 -> 已返回
 電量百分比=100.0
 
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={1, 1, 1, 1}
 === 任務回放 ===
 步驟 1: 指令=1, 結果=成功, 能源=14
@@ -173,8 +171,7 @@ script={1, 1, 1, 1}
 最終能源=2, 樣本數=6, 行動次數=3 -> 任務成功
 電量百分比=10.0
 
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={2, 1}
 === 任務回放 ===
 步驟 1: 指令=2, 結果=成功, 能源=18
