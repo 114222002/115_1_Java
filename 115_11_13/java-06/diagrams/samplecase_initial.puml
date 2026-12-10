@@ -19,4 +19,9 @@ note right of SampleCase
   unload：回傳卸下份數並歸零，空盒回 0
   不提供 setter
 end note
+note bottom of SampleCase
+  E2 審查後（初版設計保留，補註拒絕理由）：
+  拒絕模擬 AI 的 public 欄位、store 回傳 void、直接累加不檢查；
+  補回模擬 AI 缺少的 unload、getFreeSpace、getCapacity 與容量修正
+end note
 @enduml
