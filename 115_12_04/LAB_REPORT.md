@@ -303,8 +303,8 @@ Note: Some messages have been simplified; recompile with -Xdiags:verbose to get 
 
 - [x] 正式 src 重新編譯，CompareMissions 與 SampleReportDemo 符合預期
 - [x] 排除 `out/`、`.class`、`experiments/`、`ai-check/`
-- [ ] commit：待填
-- [ ] 重新取回並編譯、執行 SampleReportDemo：待填
+- [x] commit `7653fb3`「第九週 抽象類別與介面」
+- [x] 本人電腦執行 `verify_week09.ps1`（在暫存資料夾重新編譯 src 與 examples）：通過 21 項，失敗 0 項；SampleReportDemo 實際三行為「重型探測車 樣本數=6、樣本盒 樣本數=4、空盒 樣本數=0」
 
 ## 課後作業：SampleBatch 接上同一份報表
 
