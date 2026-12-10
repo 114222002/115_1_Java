@@ -13,12 +13,11 @@ public class HeavyRover extends Rover {
 
     public int getDrillCount() { return drillCount; }
 
-    // 模擬AI提出的探索方法，請核對是否符合父類別契約。
-    private String explore() {
-        if (!spendEnergy(6)) { return "能源不足"; }
-        addSamples(3);
-        countAction();
-        return "成功";
+    // [fix] 刪除模擬 AI 的 private explore（子類別同名 private 方法不是覆寫，execute 仍走 Rover 自己的 explore）。
+    // 改為覆寫父類別開放的產量方法：只回傳產量，不扣能源、不加樣本、不計次。
+    @Override
+    protected int exploreYield() {
+        return 3;
     }
 
     // 其餘部分保留模擬原稿，供後續最小修正比較。
