@@ -111,8 +111,7 @@ int 放入清單會裝箱，讀成 int 會拆箱；ArrayList<int> 為何不能�
 ![第四週驗證 1](screenshots/week04_verify_1.png)
 
 ```text
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={0}
 === 任務回放 ===
 步驟 1: 指令=0, 結果=返回, 能源=20
@@ -122,8 +121,7 @@ script={0}
 最終能源=20, 樣本數=0, 行動次數=0 -> 已返回
 電量百分比=100.0
 
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={1, 1, 2}
 === 任務回放 ===
 步驟 1: 指令=1, 結果=成功, 能源=14
@@ -135,8 +133,7 @@ script={1, 1, 2}
 最終能源=6, 樣本數=5, 行動次數=3 -> 任務成功
 電量百分比=30.0
 
-Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8
-Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+
 script={2, 2, 2, 2, 2}
 === 任務回放 ===
 步驟 1: 指令=2, 結果=成功, 能源=18
