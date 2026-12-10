@@ -1,0 +1,16 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+hide circle
+class MissionStep {
+  - command : int
+  - energy : int
+  - result : String
+  + MissionStep(command : int, energy : int, result : String)
+  + getEnergy() : int
+  + isSuccessful() : boolean
+}
+note bottom of MissionStep
+  部分成員圖：刻意省略 getCommand()、getResult()
+end note
+@enduml

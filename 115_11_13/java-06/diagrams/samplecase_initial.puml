@@ -1,0 +1,22 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+hide circle
+class SampleCase {
+  - capacity : int
+  - count : int
+  + SampleCase(capacity : int)
+  + getCapacity() : int
+  + getCount() : int
+  + getFreeSpace() : int
+  + store(amount : int) : boolean
+  + unload() : int
+}
+note right of SampleCase
+  人工初版
+  建構子：容量修正到 1..8，count = 0
+  store：amount <= 0 或 amount > 剩餘空間 → false，存量不變
+  unload：回傳卸下份數並歸零，空盒回 0
+  不提供 setter
+end note
+@enduml
