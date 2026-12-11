@@ -1,0 +1,72 @@
+@startuml
+!pragma layout smetana
+skinparam classAttributeIconSize 0
+skinparam defaultFontName "Microsoft JhengHei"
+hide circle
+hide empty members
+title 停車場計費系統 類別圖（spec v1.0）
+
+abstract class Vehicle <<abstract>> {
+  - plate : String
+  + getPlate() : String
+  + {abstract} getTypeName() : String
+  + {abstract} getHourlyRate() : int
+  + calculateFee(hours : int) : int
+  + getLabel() : String
+}
+class Car {
+  每小時 40 元
+}
+class Motorcycle {
+  每小時 10 元
+}
+class ElectricCar {
+  每小時 30 元
+}
+interface Parker <<interface>> {
+  + getTypeName() : String
+  + applyDiscount(fee : int) : int
+}
+class Visitor {
+  臨停：付原價
+}
+class MonthlyMember {
+  - memberId : String
+  月租會員：0 元
+}
+class ParkingRecord {
+  - vehicle : Vehicle
+  - parker : Parker
+  - entryHour : int
+  + hoursUntil(exitHour : int) : int
+}
+class ParkingLot {
+  - capacity : int
+  - parked : ArrayList<ParkingRecord>
+  + enter(v : Vehicle, p : Parker, hour : int) : ParkResult
+  + exit(plate : String, hour : int) : ParkResult
+  + carLines() : ArrayList<String>
+  + carLines(typeName : String) : ArrayList<String>
+  + printCars() : void
+  + printCars(typeName : String) : void
+}
+class ParkResult {
+  - success : boolean
+  - message : String
+  - fee : int
+}
+Vehicle <|-- Car
+Vehicle <|-- Motorcycle
+Vehicle <|-- ElectricCar
+Parker <|.. Visitor
+Parker <|.. MonthlyMember
+ParkingLot o--> "0..*" ParkingRecord : parked
+ParkingRecord --> "1" Vehicle
+ParkingRecord --> "1" Parker
+ParkingLot ..> ParkResult : 回傳
+note bottom of ParkingLot
+  只認得 Vehicle 與 Parker，
+  新增車種或身分不必修改這個類別。
+  carLines／printCars 各有兩個版本：過載。
+end note
+@enduml
