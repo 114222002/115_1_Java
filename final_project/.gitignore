@@ -1,4 +1,4 @@
 out/
 *.class
-.idea/
-*.iml
+.idea/workspace.xml
+.idea/shelf/
